@@ -44,8 +44,8 @@ struct DetailView: View {
                 
                 if !character.films.isEmpty {
                     VStack(alignment: .leading) {
-                    Text("Films:")
-                        .bold()
+                        Text("Films:")
+                            .bold()
                         ForEach(character.films, id: \.self) { film in
                             Text(film)
                                 .padding(.leading)
@@ -55,8 +55,8 @@ struct DetailView: View {
                 }
                 if !character.tvShows.isEmpty {
                     VStack(alignment: .leading) {
-                    Text("TV Shows:")
-                        .bold()
+                        Text("TV Shows:")
+                            .bold()
                         ForEach(character.tvShows, id: \.self) { tvShow in
                             Text(tvShow)
                                 .padding(.leading)
@@ -66,8 +66,8 @@ struct DetailView: View {
                 }
                 if !character.videoGames.isEmpty {
                     VStack(alignment: .leading) {
-                    Text("Video Games:")
-                        .bold()
+                        Text("Video Games:")
+                            .bold()
                         ForEach(character.videoGames, id: \.self) { videoGame in
                             Text(videoGame)
                                 .padding(.leading)
@@ -77,8 +77,8 @@ struct DetailView: View {
                 }
                 if !character.parkAttractions.isEmpty {
                     VStack(alignment: .leading) {
-                    Text("Parks Attractions:")
-                        .bold()
+                        Text("Parks Attractions:")
+                            .bold()
                         ForEach(character.parkAttractions, id: \.self) { parkAttraction in
                             Text(parkAttraction)
                                 .padding(.leading)
@@ -88,8 +88,8 @@ struct DetailView: View {
                 }
                 if !character.allies.isEmpty {
                     VStack(alignment: .leading) {
-                    Text("Allies:")
-                        .bold()
+                        Text("Allies:")
+                            .bold()
                         ForEach(character.allies, id: \.self) { ally in
                             Text(ally)
                                 .padding(.leading)
@@ -99,8 +99,8 @@ struct DetailView: View {
                 }
                 if !character.enemies.isEmpty {
                     VStack(alignment: .leading) {
-                    Text("Enemies:")
-                        .bold()
+                        Text("Enemies:")
+                            .bold()
                         ForEach(character.enemies, id: \.self) { enemy in
                             Text(enemy)
                                 .padding(.leading)
@@ -108,8 +108,6 @@ struct DetailView: View {
                     }
                     .padding(.bottom)
                 }
-                
-                
                 Spacer()
             }
             .font(.title2)
@@ -117,22 +115,23 @@ struct DetailView: View {
             .padding()
         }
     }
-    
-    #Preview {
-        DetailView(character:
-                    DisneyCharacter(
-                        name: "Swifty"
-                        imageUrl: "https://developer.apple.com/assets/elements/icons/swift/swift-128x128_2x.png",
-                        films: ["Swifty Musical"],
-                        tvShows: ["A Swifty Cartoon", "A Very Swifty Christmas"],
-                        videoGames: ["Swift Cart"],
-                        parkAttractions: [
-                            "Swift Mountain"
-                            "Swift Cruise"
-                            "It's a Swift World After All"
-                        ],
-                        allies: ["Our entire class"]
-                        enemies: []
-                    )
-        )
-    }
+}
+#Preview {
+    DetailView(character:
+                DisneyCharacter(
+                    name: "Swifty",
+                    imageUrl: "https://developer.apple.com/assets/elements/icons/swift/swift-128x128_2x.png",
+                    films: ["Swifty Musical"],
+                    tvShows: ["A Swifty Cartoon", "A Very Swifty Christmas"],
+                    videoGames: ["Swift Cart"],
+                    parkAttractions: [
+                        "Swift Mountain",
+                        "Swift Cruise",
+                        "It's a Swift World After All"
+                    ],
+                    allies: ["Our entire class"],
+                    enemies: []
+                )
+    )
+}
+
